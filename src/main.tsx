@@ -1,0 +1,19 @@
+import { CssBaseline } from '@mui/material'
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import 'leaflet/dist/leaflet.css'
+import 'leaflet.markercluster/dist/MarkerCluster.css'
+import 'leaflet.markercluster/dist/MarkerCluster.Default.css'
+import './index.css'
+import App from './App.tsx'
+
+const rootElement = document.getElementById('root')
+
+if (rootElement) {
+  createRoot(rootElement).render(
+    <StrictMode>
+      <CssBaseline />
+      <App />
+    </StrictMode>
+  )
+}
